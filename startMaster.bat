@@ -1,0 +1,1 @@
+node C:\Users\Admin\Desktop\DDOS\Master\DDOSmaster.js

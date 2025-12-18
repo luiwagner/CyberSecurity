@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form id="userForm">
+        <label for="eingabe">Hier namen eingeben:</label>
+        <input type="text" id="name" name="name">
+        <input type="submit">
+    </form>
+    <h1 id="Hallo" style="display: none">Hallo <span id="namensAnzeige"></span></h1>
+    
+    <script>
+        const halloAnzeige = document.getElementById("Hallo")
+        const namensAnzeige = document.getElementById("namensAnzeige")
+        document.getElementById("userForm").addEventListener("submit", (event) => {
+            event.preventDefault()
+            const name = new FormData(event.target).get("name")
+            halloAnzeige.style.display = "inline"
+            
+            namensAnzeige.innerHTML = name
+        })
+    </script>
+</body>
+</html>
